@@ -4,7 +4,7 @@ defmodule Relex.MixProject do
   def project do
     [
       app: :relex,
-      version: "2.0.1",
+      version: "2.0.2",
       elixir: "~> 1.16",
       description: "Relaxed release management for Elixir projects",
       package: package(),
