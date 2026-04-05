@@ -81,7 +81,7 @@ defmodule Relex do
       ]
 
   Both keys are optional. See the
-  [README](https://github.com/relex-project/relex) for details.
+  [README](https://github.com/rodgco/relex) for details.
 
   ## Rollback & Amend
 

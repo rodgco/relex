@@ -72,7 +72,7 @@ defmodule Mix.Tasks.Relex.Init do
   defp build_config(nil) do
     """
     # Relex configuration
-    # See: https://github.com/relex-project/relex
+    # See: https://github.com/rodgco/relex
     [
       # AI CLI for changelog generation (default: Claude Code)
       # ai_cmd: {"claude", ["-p"]},
@@ -89,7 +89,7 @@ defmodule Mix.Tasks.Relex.Init do
   defp build_config(ai_cmd) do
     """
     # Relex configuration
-    # See: https://github.com/relex-project/relex
+    # See: https://github.com/rodgco/relex
     [
       # AI CLI for changelog generation
       ai_cmd: #{inspect(ai_cmd)},

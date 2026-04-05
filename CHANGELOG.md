@@ -88,7 +88,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Recommend [relex-project/relex_skills](https://github.com/relex-project/relex_skills) changelog skill in README for AI-assisted dev tools
+- Recommend [rodgco/relex_skills](https://github.com/rodgco/relex_skills) changelog skill in README for AI-assisted dev tools
 - Suggest installing the changelog skill via `npx skills` after Igniter setup
 
 ### Changed
@@ -163,22 +163,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Git commit and annotated tag creation
 - `--dry-run` option to preview changes
 
-[Unreleased]: https://github.com/relex-project/relex/compare/v2.0.0...HEAD
-[2.0.0]: https://github.com/relex-project/relex/compare/v1.6.0...v2.0.0
-[1.6.0]: https://github.com/relex-project/relex/compare/v1.6.0-dev.1...v1.6.0
-[1.6.0-dev.1]: https://github.com/relex-project/relex/compare/v1.5.0...v1.6.0-dev.1
-[1.5.0]: https://github.com/relex-project/relex/compare/v1.4.0...v1.5.0
-[1.4.0]: https://github.com/relex-project/relex/compare/v1.3.0...v1.4.0
-[1.3.0]: https://github.com/relex-project/relex/compare/v1.2.3...v1.3.0
-[1.2.3]: https://github.com/relex-project/relex/compare/v1.2.2...v1.2.3
-[1.2.2]: https://github.com/relex-project/relex/compare/v1.2.1...v1.2.2
-[1.2.1]: https://github.com/relex-project/relex/compare/v1.2.0...v1.2.1
-[1.2.0]: https://github.com/relex-project/relex/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/relex-project/relex/compare/v1.0.3...v1.1.0
-[1.0.3]: https://github.com/relex-project/relex/compare/v1.0.2...v1.0.3
-[1.0.2]: https://github.com/relex-project/relex/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/relex-project/relex/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/relex-project/relex/compare/v0.2.1...v1.0.0
-[0.2.1]: https://github.com/relex-project/relex/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/relex-project/relex/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/relex-project/relex/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rodgco/relex/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/rodgco/relex/compare/v1.6.0...v2.0.0
+[1.6.0]: https://github.com/rodgco/relex/compare/v1.6.0-dev.1...v1.6.0
+[1.6.0-dev.1]: https://github.com/rodgco/relex/compare/v1.5.0...v1.6.0-dev.1
+[1.5.0]: https://github.com/rodgco/relex/compare/v1.4.0...v1.5.0
+[1.4.0]: https://github.com/rodgco/relex/compare/v1.3.0...v1.4.0
+[1.3.0]: https://github.com/rodgco/relex/compare/v1.2.3...v1.3.0
+[1.2.3]: https://github.com/rodgco/relex/compare/v1.2.2...v1.2.3
+[1.2.2]: https://github.com/rodgco/relex/compare/v1.2.1...v1.2.2
+[1.2.1]: https://github.com/rodgco/relex/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/rodgco/relex/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/rodgco/relex/compare/v1.0.3...v1.1.0
+[1.0.3]: https://github.com/rodgco/relex/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/rodgco/relex/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/rodgco/relex/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/rodgco/relex/compare/v0.2.1...v1.0.0
+[0.2.1]: https://github.com/rodgco/relex/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/rodgco/relex/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/rodgco/relex/releases/tag/v0.1.0

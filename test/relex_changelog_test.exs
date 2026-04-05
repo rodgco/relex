@@ -33,8 +33,8 @@ defmodule RelexChangelogTest do
 
       - Initial release
 
-      [Unreleased]: https://github.com/relex-project/relex/compare/v1.0.0...HEAD
-      [1.0.0]: https://github.com/relex-project/relex/releases/tag/v1.0.0
+      [Unreleased]: https://github.com/rodgco/relex/compare/v1.0.0...HEAD
+      [1.0.0]: https://github.com/rodgco/relex/releases/tag/v1.0.0
       """)
 
       update_changelog("1.1.0", "2026-03-29")
@@ -42,13 +42,13 @@ defmodule RelexChangelogTest do
       result = File.read!(@changelog_file)
 
       assert result =~
-               "[Unreleased]: https://github.com/relex-project/relex/compare/v1.1.0...HEAD"
+               "[Unreleased]: https://github.com/rodgco/relex/compare/v1.1.0...HEAD"
 
       assert result =~
-               "[1.1.0]: https://github.com/relex-project/relex/compare/v1.0.0...v1.1.0"
+               "[1.1.0]: https://github.com/rodgco/relex/compare/v1.0.0...v1.1.0"
 
       assert result =~
-               "[1.0.0]: https://github.com/relex-project/relex/releases/tag/v1.0.0"
+               "[1.0.0]: https://github.com/rodgco/relex/releases/tag/v1.0.0"
     end
 
     test "handles consecutive releases correctly" do
@@ -73,9 +73,9 @@ defmodule RelexChangelogTest do
 
       - Initial release
 
-      [Unreleased]: https://github.com/relex-project/relex/compare/v1.1.0...HEAD
-      [1.1.0]: https://github.com/relex-project/relex/compare/v1.0.0...v1.1.0
-      [1.0.0]: https://github.com/relex-project/relex/releases/tag/v1.0.0
+      [Unreleased]: https://github.com/rodgco/relex/compare/v1.1.0...HEAD
+      [1.1.0]: https://github.com/rodgco/relex/compare/v1.0.0...v1.1.0
+      [1.0.0]: https://github.com/rodgco/relex/releases/tag/v1.0.0
       """)
 
       update_changelog("1.1.1", "2026-03-30")
@@ -83,13 +83,13 @@ defmodule RelexChangelogTest do
       result = File.read!(@changelog_file)
 
       assert result =~
-               "[Unreleased]: https://github.com/relex-project/relex/compare/v1.1.1...HEAD"
+               "[Unreleased]: https://github.com/rodgco/relex/compare/v1.1.1...HEAD"
 
       assert result =~
-               "[1.1.1]: https://github.com/relex-project/relex/compare/v1.1.0...v1.1.1"
+               "[1.1.1]: https://github.com/rodgco/relex/compare/v1.1.0...v1.1.1"
 
       assert result =~
-               "[1.1.0]: https://github.com/relex-project/relex/compare/v1.0.0...v1.1.0"
+               "[1.1.0]: https://github.com/rodgco/relex/compare/v1.0.0...v1.1.0"
     end
 
     test "handles pre-release versions in comparison links" do
@@ -108,8 +108,8 @@ defmodule RelexChangelogTest do
 
       - Feature
 
-      [Unreleased]: https://github.com/relex-project/relex/compare/v1.1.0...HEAD
-      [1.1.0]: https://github.com/relex-project/relex/releases/tag/v1.1.0
+      [Unreleased]: https://github.com/rodgco/relex/compare/v1.1.0...HEAD
+      [1.1.0]: https://github.com/rodgco/relex/releases/tag/v1.1.0
       """)
 
       update_changelog("1.2.0-rc.1", "2026-03-30")
@@ -117,10 +117,10 @@ defmodule RelexChangelogTest do
       result = File.read!(@changelog_file)
 
       assert result =~
-               "[Unreleased]: https://github.com/relex-project/relex/compare/v1.2.0-rc.1...HEAD"
+               "[Unreleased]: https://github.com/rodgco/relex/compare/v1.2.0-rc.1...HEAD"
 
       assert result =~
-               "[1.2.0-rc.1]: https://github.com/relex-project/relex/compare/v1.1.0...v1.2.0-rc.1"
+               "[1.2.0-rc.1]: https://github.com/rodgco/relex/compare/v1.1.0...v1.2.0-rc.1"
     end
 
     test "preserves changelog without comparison links" do
